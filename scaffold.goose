@@ -12,9 +12,6 @@ import src.aoc.registry;
 // A new day's module. {day} stands for the day's number, {dd} for its two
 // digits.
 let DAY_TEMPLATE = """
-    // Advent of Code, day {day}.
-
-    import std;
     import .aoc.template;
     namespace day{dd};
 
